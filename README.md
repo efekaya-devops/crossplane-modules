@@ -43,3 +43,9 @@ for just reading the code though.
 Other repos in the platform: [backstage-idp](https://github.com/efekaya-devops/backstage-idp) ·
 [idp-gitops](https://github.com/efekaya-devops/idp-gitops) · [terraform-modules](https://github.com/efekaya-devops/terraform-modules) ·
 
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+More platform engineering tools and help: [efekaya.io](https://efekaya.io).
